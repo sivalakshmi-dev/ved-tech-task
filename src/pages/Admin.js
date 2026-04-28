@@ -5,7 +5,7 @@ export default function Admin() {
     const [data, setData] = useState([]);
 
     useEffect(() => {
-        axios.get("http://localhost:5000/api/contact")
+        axios.get("https://ved-tech-task-3.onrender.com/api/contact")
             .then(res => setData(res.data));
     }, []);
 

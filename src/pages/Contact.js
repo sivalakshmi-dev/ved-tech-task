@@ -10,7 +10,7 @@ export default function Contact() {
 
     const handleSubmit = async (e) => {
         e.preventDefault();
-        await axios.post("http://localhost:5000/api/contact", form);
+        await axios.post("https://ved-tech-task-3.onrender.com/api/contact", form);
         alert("Form Submitted");
     };
 
